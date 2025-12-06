@@ -2,9 +2,10 @@ package unioeste.geral.pessoa.bo;
 
 import unioeste.geral.endereco.bo.EnderecoEspecifico;
 
+import java.io.Serializable;
 import java.util.List;
 
-public abstract class Pessoa {
+public abstract class Pessoa implements Serializable {
     private Long id;
     private String nome;
     private String nomeSocial;

@@ -1,6 +1,8 @@
 package unioeste.geral.pessoa.bo;
 
-public class DDD {
+import java.io.Serializable;
+
+public class DDD implements Serializable {
     private Long id;
     private String codigo;
     public DDD(Long id, String codigo) {

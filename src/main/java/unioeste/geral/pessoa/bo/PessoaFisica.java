@@ -2,9 +2,10 @@ package unioeste.geral.pessoa.bo;
 
 import unioeste.geral.endereco.bo.EnderecoEspecifico;
 
+import java.io.Serializable;
 import java.util.List;
 
-public class PessoaFisica extends Pessoa {
+public class PessoaFisica extends Pessoa implements Serializable {
     private String cpf;
     private String primeiroNome;
     private String sobreNome;

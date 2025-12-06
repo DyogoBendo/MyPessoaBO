@@ -1,6 +1,8 @@
 package unioeste.geral.pessoa.bo;
 
-public class Fone {
+import java.io.Serializable;
+
+public class Fone implements Serializable {
     private String codigo;
     private DDD ddd;
     private DDI ddi;

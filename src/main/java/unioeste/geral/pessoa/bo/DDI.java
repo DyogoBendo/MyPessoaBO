@@ -1,6 +1,8 @@
 package unioeste.geral.pessoa.bo;
 
-public class DDI {
+import java.io.Serializable;
+
+public class DDI implements Serializable {
     private Long id;
     private String codigo;
 

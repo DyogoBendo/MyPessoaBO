@@ -1,6 +1,8 @@
 package unioeste.geral.pessoa.bo;
 
-public class Email {
+import java.io.Serializable;
+
+public class Email implements Serializable {
     private String enderecoEmail;
 
     public Email(String enderecoEmail) {
