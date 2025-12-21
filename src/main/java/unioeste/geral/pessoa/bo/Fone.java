@@ -3,25 +3,25 @@ package unioeste.geral.pessoa.bo;
 import java.io.Serializable;
 
 public class Fone implements Serializable {
-    private String codigo;
+    private String numero;
     private DDD ddd;
     private DDI ddi;
 
     public Fone() {
     }
 
-    public Fone(String codigo, DDD ddd, DDI ddi) {
-        this.codigo = codigo;
+    public Fone(String numero, DDD ddd, DDI ddi) {
+        this.numero = numero;
         this.ddd = ddd;
         this.ddi = ddi;
     }
 
-    public String getCodigo() {
-        return codigo;
+    public String getNumero() {
+        return numero;
     }
 
-    public void setCodigo(String codigo) {
-        this.codigo = codigo;
+    public void setNumero(String numero) {
+        this.numero = numero;
     }
 
     public DDD getDdd() {

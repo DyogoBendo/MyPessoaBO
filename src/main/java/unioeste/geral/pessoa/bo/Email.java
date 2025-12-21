@@ -5,6 +5,9 @@ import java.io.Serializable;
 public class Email implements Serializable {
     private String enderecoEmail;
 
+    public Email() {
+    }
+
     public Email(String enderecoEmail) {
         this.enderecoEmail = enderecoEmail;
     }
